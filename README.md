@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://github.com/muqaddas54.png" width="140" style="border-radius:50%;" alt="Muqaddas Shamim"/>
+<!-- <img src="https://github.com/muqaddas54.png" width="140" style="border-radius:50%;" alt="Muqaddas Shamim"/> -->
 
 # MUQADDAS SHAMIM
 
