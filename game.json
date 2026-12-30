@@ -1,0 +1,39 @@
+{
+  "name": "Fi Infinite",
+  "version": "1.0.0",
+  "description": "Sort the coloured balls into tubes. Endless levels that get trickier, with mystery levels and tall tubes along the way.",
+  "genres": ["Puzzle"],
+  "developer": {
+    "name": "MuQaddas Shamim",
+    "logo": [
+      { "size": { "width": 512, "height": 512 }, "src": "developer-logo.png" }
+    ]
+  },
+  "marketingAssets": {
+    "horizontalBanners": [
+      { "size": { "width": 1920, "height": 1080 }, "src": "banner-h-1920x1080.png" },
+      { "size": { "width": 480, "height": 270 }, "src": "banner-h-480x270.png" },
+      { "size": { "width": 240, "height": 135 }, "src": "banner-h-240x135.png" }
+    ],
+    "verticalBanners": [
+      { "size": { "width": 1080, "height": 1920 }, "src": "banner-v-1080x1920.png" },
+      { "size": { "width": 270, "height": 480 }, "src": "banner-v-270x480.png" },
+      { "size": { "width": 135, "height": 240 }, "src": "banner-v-135x240.png" }
+    ],
+    "screenshots": [
+      { "size": { "width": 1080, "height": 1920 }, "src": "screenshot-1.png" },
+      { "size": { "width": 1080, "height": 1920 }, "src": "screenshot-2.png" },
+      { "size": { "width": 1080, "height": 1920 }, "src": "screenshot-3.png" },
+      { "size": { "width": 1080, "height": 1920 }, "src": "screenshot-4.png" }
+    ],
+    "gameIcons": [
+      { "size": { "width": 512, "height": 512 }, "src": "icon-512.png" },
+      { "size": { "width": 256, "height": 256 }, "src": "icon-256.png" },
+      { "size": { "width": 128, "height": 128 }, "src": "icon-128.png" }
+    ]
+  },
+  "entrypoint": "game.html",
+  "files": ["game.html", "game.js", "levels.js"],
+  "orientation": "Any",
+  "supportsLowEndDevices": true
+}
